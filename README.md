@@ -8,12 +8,16 @@ Looking back at the original files now makes me smile — complete with tiny beg
 
 I cleaned up the typos and layout just enough so everything renders nicely in modern browsers — while keeping every original shape, color, and animation faithful to the very first time I fell in love with CSS.
 
+## What Makes the Emojis Special
+
+They are **single-div CSS emojis** — the signature trick behind this whole project! Each emoji is crafted from a single inner `<div>` (for the face/expression) paired with clever `::before` and `::after` pseudo-elements, gradients, borders, and `border-radius` to draw eyes, smiles, hearts, a floating halo, a tongue, and angled angry eyebrows without any images, SVGs, or extra markup.
+
 ## What's Inside
 
 | File | Creation |
 | --- | --- |
 | `index.html` | Simple landing page linking both creations |
-| `msg.html` + `c.css` | **CSS Emojis** — Four expressive faces (*Smile*, *In Love*, *Angel* with a floating sky-blue halo, and *Angry*) crafted purely from divs, borders, gradients, and `::before` / `::after` pseudo-elements |
+| `msg.html` + `c.css` | **Single-Div CSS Emojis** — Four expressive faces (*Smile*, *In Love*, *Angel* with a floating sky-blue halo, and *Angry*) crafted as single-div pure CSS art using borders, gradients, and `::before` / `::after` pseudo-elements |
 | `practice.html` + `v.css` | **Please Wait Loader** — A 7-dot staggered spinning loader paired with an animated yellow little character with sparkling eyes and falling tears |
 
 ## How to View
